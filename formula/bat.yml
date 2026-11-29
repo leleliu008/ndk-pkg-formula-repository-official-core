@@ -1,6 +1,6 @@
 summary: Clone of cat(1) with syntax highlighting and Git integration
-src-url: https://github.com/sharkdp/bat/archive/refs/tags/v0.26.1.tar.gz
-src-sha: 4474de87e084953eefc1120cf905a79f72bbbf85091e30cf37c9214eafcaa9c9
+src-url: https://github.com/sharkdp/bat/archive/refs/tags/v0.27.0.tar.gz
+src-sha: e7da57c30a7bf3c731bbc95d0be29ef14bab9e26ef8f0871df8ccaee241678dc
 license: Apache-2.0
 dep-pkg: libz
 
