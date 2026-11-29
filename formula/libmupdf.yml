@@ -1,8 +1,8 @@
 summary: Lightweight PDF and XPS viewer
 git-url: git://git.ghostscript.com/mupdf.git
 web-url: https://mupdf.com/
-src-url: https://github.com/ArtifexSoftware/mupdf-downloads/releases/download/1.28.6/mupdf-1.28.6-source.tar.gz
-src-sha: dc85000640a45d90ca9b77b061f6ca67cce0c4d4fbecf8819647baf573eef101
+src-url: https://github.com/ArtifexSoftware/mupdf-downloads/releases/download/1.28.7/mupdf-1.28.7-source.tar.gz
+src-sha: 4052527c5064dc15033f8c2d842665afd409be520c9f52945ef703e5dec9d3ea
 license: AGPL-3.0-or-later
 dep-pkg: libopenssl libtesseract libjbig2dec libharfbuzz libgumbo libmujs
 
