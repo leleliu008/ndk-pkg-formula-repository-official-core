@@ -1,7 +1,8 @@
 summary: C library for parsing and emitting YAML
-src-url: https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz
-src-sha: c642ae9b75fee120b2d96c712538bd2cf283228d2337df2cf2988e3c02678ef4
+src-url: https://github.com/yaml/libyaml/archive/refs/tags/0.2.7.tar.gz
+src-sha: 7f76964485c67dc4e1537fdfd4ad5c8772bcef501c5451b617e43f831034994e
 license: MIT
-bsystem: configure
+dep-upp: libtool
+bsystem: autotools
 
 developer: Kirill Simonov <xi@resolvent.net>
