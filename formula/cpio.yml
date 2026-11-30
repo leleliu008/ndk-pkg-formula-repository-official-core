@@ -4,9 +4,8 @@ src-sha: 937610b97c329a1ec9268553fb780037bcfff0dcffe9725ebc4fd9c1aa9075db
 license: GPL-3.0-or-later
 install: configure --disable-mt
 
-# no member named '_p' in 'struct __sFILE'  return fp->_p - fp->_bf._base;
-# https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/stdio.h.html
-# https://github.com/android/ndk/issues/513
-# https://github.com/innogames/android-ndk/blob/master/platforms/android-23/arch-arm/usr/include/stdio.h
-# https://github.com/android/ndk/issues/295
-api-min: 23
+dopatch: |
+    if [ "$GITHUB_ACTIONS" = true ] ; then
+        # https://github.com/termux/termux-packages/blob/master/ndk-patches/30/time.h.patch
+        gsed -i -e '/^struct __timezone_t/i \#if __BIONIC_AVAILABILITY_GUARD(35)' -e '/^typedef struct __timezone_t/a \#endif' "$ANDROID_NDK_SYSROOT/usr/include/time.h"
+    fi
