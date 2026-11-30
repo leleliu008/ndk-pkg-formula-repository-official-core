@@ -5,6 +5,14 @@ license: GPL-3.0-or-later
 dep-pkg: libglob
 ppflags: -D__USE_FORTIFY_LEVEL=0 -D__POSIX_VISIBLE=199209 -D__BSD_VISIBLE
 
+dopatch: |
+    if [ "$GITHUB_ACTIONS" = true ] ; then
+        # https://github.com/termux/termux-packages/blob/master/ndk-patches/30/time.h.patch
+        gsed -i -e '/^struct __timezone_t/i \#if __BIONIC_AVAILABILITY_GUARD(35)' -e '/^typedef struct __timezone_t/a \#endif' "$ANDROID_NDK_SYSROOT/usr/include/time.h"
+    fi
+
+    gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
+
 install: |
     configure \
         --with-included-regex \
@@ -13,7 +21,3 @@ install: |
         --without-selinux \
         --disable-acl \
         --disable-gcc-warnings
-
-# no member named '_p' in 'struct __sFILE'
-#  return fp->_p - fp->_bf._base;
-api-min: 24
