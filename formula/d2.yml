@@ -1,6 +1,6 @@
 summary: A modern diagram scripting language that turns text to diagrams
-src-url: https://github.com/d2lang/d2/archive/refs/tags/v0.10.0.tar.gz
-src-sha: a1978c3cc6c334ef09756f2d5eceb931402cf0a2a7335eaa96386e8d6c4695b7
+src-url: https://github.com/d2lang/d2/archive/refs/tags/v0.10.1.tar.gz
+src-sha: 0d5feef3944d1c84ca974bd9ccca0b71c68fe08372f56b58b3c35b2327108f47
 license: MPL-2.0
 
 install: gow -X oss.terrastruct.com/d2/lib/version.Version=$PACKAGE_VERSION
