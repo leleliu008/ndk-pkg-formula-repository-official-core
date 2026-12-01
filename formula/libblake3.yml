@@ -1,6 +1,6 @@
 summary: C implementations of the BLAKE3 cryptographic hash function
-src-url: https://github.com/BLAKE3-team/BLAKE3/archive/refs/tags/1.8.8.tar.gz
-src-sha: a5b927e875e16ebe76bacc1961107d2135637aab39ef227006fea27634e94cfe
+src-url: https://github.com/BLAKE3-team/BLAKE3/archive/refs/tags/1.8.9.tar.gz
+src-sha: e5c4e4cc0cf38530aa34ed9db3579e0bcfb8a130029f724196a7e8ec9be69748
 license: CC0-1.0 Apache-2.0
 bscript: c
 install: cmakew 2
