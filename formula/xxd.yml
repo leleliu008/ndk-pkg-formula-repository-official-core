@@ -1,7 +1,7 @@
 summary: A command-line tool to create a hex dump of a given file or standard input
 web-url: https://www.vim.org/
-src-url: https://github.com/vim/vim/archive/refs/tags/v9.2.1439.tar.gz
-src-sha: 1470d492751c80c5ee312135602410b59efda32fda3ccc32acd35f6fbc5383b3
+src-url: https://github.com/vim/vim/archive/refs/tags/v9.2.1448.tar.gz
+src-sha: e483c63f0be58183033a7d818566eb9eef172ba768bf9cee64db416508794736
 license: Vim
 
 bscript: src/xxd
