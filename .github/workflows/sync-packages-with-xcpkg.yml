@@ -19,6 +19,11 @@ jobs:
       - run: git clone --depth=1 https://github.com/leleliu008/ndk-pkg-formula-repository-official-core b
 
       - run: |
+          cd a/formula/
+
+          rm llvm*.yml gobject-introspection.yml libicu@7[45].yml xcbeautify.yml xcpkg.yml osx-cpu-temp.yml
+
+      - run: |
           I=0
 
           for f in a/formula/*.yml

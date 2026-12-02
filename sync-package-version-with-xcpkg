@@ -2,16 +2,16 @@
 
 set -ex
 
-COLOR_RED='\033[0;31m'          # Red
-COLOR_GREEN='\033[0;32m'        # Green
-COLOR_YELLOW='\033[0;33m'       # Yellow
-COLOR_BLUE='\033[0;94m'         # Blue
-COLOR_PURPLE='\033[0;35m'       # Purple
-COLOR_OFF='\033[0m'             # Reset
+COLOR_RED='\033[0;31m'
+COLOR_GREEN='\033[0;32m'
+COLOR_YELLOW='\033[0;33m'
+COLOR_BLUE='\033[0;94m'
+COLOR_PURPLE='\033[0;35m'
+COLOR_OFF='\033[0m'
 
 run() {
-    echo "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$@${COLOR_OFF}"
-    eval "$@"
+    printf '%b\n' "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$*${COLOR_OFF}" >&2
+    "$@"
 }
 
 version_sort() {
@@ -130,9 +130,9 @@ do
         FORMULA_FILENAME="${FORMULA_FILEPATH_A#formula/}"
         PACKAGE_NAME="${FORMULA_FILENAME%.yml}"
 
-        if ./ndk-pkg install "android-35-arm64-v8a/$PACKAGE_NAME" -I formula ; then
+        if ./ndk-pkg install "android-37-arm64-v8a/$PACKAGE_NAME" -I formula ; then
             git add "$FORMULA_FILEPATH_A"
-            git commit -m "github-actions-auto-upgrade $FORMULA_FILEPATH_A $VERSION_A -> $VERSION_B"
+            git commit -m "update package $FORMULA_FILEPATH_A $VERSION_A -> $VERSION_B"
             git push origin master
         else
             git checkout "$FORMULA_FILEPATH_A"
