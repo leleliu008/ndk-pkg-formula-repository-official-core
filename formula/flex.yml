@@ -1,6 +1,6 @@
 summary: The Fast Lexical Analyzer, generates Scanners (tokenizers)
-src-url: https://github.com/westes/flex/releases/download/v2.7.13/flex-2.7.13.tar.gz
-src-sha: f4bf0b01ab663e38051c66b84418138ed6b8b1f84262d655703f710cc0bfa549
+src-url: https://github.com/westes/flex/releases/download/v2.7.15/flex-2.7.15.tar.gz
+src-sha: 662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3
 license: BSD-2-Clause
 dep-upp: gm4
 install: configure --enable-warnings LIBS=-lm
