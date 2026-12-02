@@ -10,12 +10,12 @@ COLOR_PURPLE='\033[0;35m'
 COLOR_OFF='\033[0m'
 
 echo() {
-    printf '%b\n' "$*"
+    printf '%s\n' "$*"
 }
 
 run() {
-    echo "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$@${COLOR_OFF}"
-    eval "$@"
+    printf '%b\n' "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$*${COLOR_OFF}"
+    "$@"
 }
 
 
@@ -43,7 +43,7 @@ addnew() {
     echo
 
     run git add "$1"
-    run git commit -m "'addnew package ${1%.yml}$VERSION'"
+    run git commit -m "addnew package ${1%.yml}$VERSION"
     run git push origin master
 }
 
@@ -112,7 +112,7 @@ update() {
     echo
 
     run git add "$1"
-    run git commit -m "'update package ${1%.yml}$VERSION'"
+    run git commit -m "update package ${1%.yml}$VERSION"
     run git push origin master
 }
 
@@ -142,7 +142,7 @@ do
                     ;;
                 D)
                     run git add "$f"
-                    run git commit -m "'delete package ${f%.yml}'"
+                    run git commit -m "delete package ${f%.yml}"
                     run git push origin master
                     ;;
                 \?\?)
