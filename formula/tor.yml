@@ -1,6 +1,6 @@
 summary: Anonymizing overlay network for TCP
-src-url: https://www.torproject.org/dist/tor-0.4.9.17.tar.gz
-src-sha: ff372c41ee7013557fe5b7acd96c909950b27a7959c59fcb87c02591682fabe2
+src-url: https://www.torproject.org/dist/tor-0.4.9.18.tar.gz
+src-sha: d40321e3b9fadd8783e2c9d1606586592f2c65184b1c6e81d1fbe3fd586cdc59
 license: BSD-2-Clause BSD-3-Clause MIT NCSA
 dep-pkg: libevent libscrypt libzstd liblzma libz
 ppflags: -UNDEBUG
