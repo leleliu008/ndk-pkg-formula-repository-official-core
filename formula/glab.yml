@@ -1,5 +1,5 @@
 summary: A GitLab CLI tool bringing GitLab to your command line
-src-url: https://gitlab.com/gitlab-org/cli/-/archive/v1.134.0/cli-v1.134.0.tar.gz
-src-sha: 51c453cb91d8890468c0bf611a5cd988433e063db6ba3755c884f71e8b8af2f9
+src-url: https://gitlab.com/gitlab-org/cli/-/archive/v1.135.0/cli-v1.135.0.tar.gz
+src-sha: ecfd255fea77df300a8d68493c63021ae2bfb5e40ef1751c6f697ada4e1c06c2
 license: MIT
 install: gow -X main.debugMode=false ./cmd/glab
