@@ -1,5 +1,5 @@
 summary: CBOR protocol implementation for C and others
-src-url: https://github.com/PJK/libcbor/archive/refs/tags/v0.15.0.tar.gz
-src-sha: c94145d3c22e67cff9a3325dc036b4545a49a42231553995be4947d52cf2ef57
+src-url: https://github.com/PJK/libcbor/archive/refs/tags/v0.15.1.tar.gz
+src-sha: c91d9ecbb5c85a019a0529350e5fc6c9b93375f39ae16b337059ca4fa520bc53
 license: MIT
 install: cmakew 2 -DWITH_EXAMPLES=OFF
