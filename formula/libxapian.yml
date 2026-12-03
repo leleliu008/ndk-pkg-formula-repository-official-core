@@ -1,7 +1,7 @@
 summary: C++ search engine library
 web-url: https://xapian.org/
-src-url: https://oligarchy.co.uk/xapian/2.1.0/xapian-core-2.1.0.tar.xz
-src-sha: 8e1259586d342e3d12b5e1f772e9185a10f2ba16e541566b5c3c239f71b8aacc
+src-url: https://oligarchy.co.uk/xapian/2.2.0/xapian-core-2.2.0.tar.xz
+src-sha: 9b6dafef9fbdb20a49c7a918279fb3acefa2a9d7cb2b5ffd06846d4cf345f595
 license: GPL-2.0-or-later
 dep-pkg: libz libuuid
 bsystem: configure
