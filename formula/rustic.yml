@@ -1,0 +1,9 @@
+summary: A backup tool that provides fast, encrypted, deduplicated backups
+src-url: https://github.com/rustic-rs/rustic/archive/refs/tags/v0.12.0.tar.gz
+src-sha: 41c496bee7dcfad0922d4d9e760be19f713ffaaa55fe92716943ca3ecc62d26e
+license: MIT Apache-2.0
+bsystem: cargo
+prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
+
+# int getgrgid_r(gid_t __gid, struct group* __group, char* __buf, size_t __n, struct group** __result) __INTRODUCED_IN(24);
+api-min: 24
