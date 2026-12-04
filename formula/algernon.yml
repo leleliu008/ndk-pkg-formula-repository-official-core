@@ -1,5 +1,5 @@
 summary: Pure Go web server with Lua, Markdown, HTTP/2 and template support
-src-url: https://github.com/xyproto/algernon/archive/refs/tags/v1.18.0.tar.gz
-src-sha: cab6c9014601b475bb81b88181e427d471236c705eaff44e4709281ada59bd70
+src-url: https://github.com/xyproto/algernon/archive/refs/tags/v1.18.1.tar.gz
+src-sha: 50e45432100774d2d039760dcea692c31ec327cde42650a1b50a59c890f8ed25
 license: MIT
 install: gow -mod vendor
