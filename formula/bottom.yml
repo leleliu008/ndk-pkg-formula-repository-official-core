@@ -1,0 +1,10 @@
+summary: Yet another cross-platform graphical process/system monitor
+web-url: https://clementtsang.github.io/bottom/
+src-url: https://github.com/ClementTsang/bottom/archive/refs/tags/0.15.0.tar.gz
+src-sha: 9b38fd551ef9e67bb8dc09a658e7c9594913fc5c43154f264d5b776416ad1c4d
+license: MIT
+install: cargow install --no-default-features
+
+# int getifaddrs(struct ifaddrs** __list_ptr) __INTRODUCED_IN(24);
+# void freeifaddrs(struct ifaddrs* __ptr) __INTRODUCED_IN(24);
+api-min: 24
