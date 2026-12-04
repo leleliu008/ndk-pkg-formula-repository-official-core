@@ -34,3 +34,5 @@ install: |
         -DENABLE_OPENSSL=ON \
         -DENABLE_INSTALL=ON \
         -DBUILD_SHARED_LIBS=ON
+
+dotweak: gsed -i 's|-lcrypto|-lcrypto -ldl|' lib/pkgconfig/libarchive.pc

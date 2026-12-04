@@ -1,0 +1,5 @@
+summary: C examples
+git-url: https://github.com/leleliu008/C-examples
+license: Apache-2.0
+dep-pkg: libcurl libgit2 libyaml libarchive libqrencode
+bsystem: cmake
