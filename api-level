@@ -8,19 +8,20 @@ unset LINKAGE
 unset API_LEVEL
 
 PKGTYPE=$(./ndk-pkg info "$1" pkgtype)
+BSYSTEM=$(./ndk-pkg info "$1" bsystem)
+
+USE_GO=
+USE_SWIFT=
+
+for item in $BSYSTEM
+do
+    case $item in
+        go)    USE_GO=1;    break ;;
+        swift) USE_SWIFT=1; break ;;
+    esac
+done
 
 if [ "$PKGTYPE" = exe ] && [ "$2" = '--static' ] ; then
-    BSYSTEM=$(./ndk-pkg info "$1" bsystem)
-
-    USE_GO=
-
-    for item in $BSYSTEM
-    do
-        case $item in
-            go) USE_GO=1; break
-        esac
-    done
-
     if [ "$USE_GO" != 1 ] ; then
         LINKAGE=$(./ndk-pkg info "$1" linkage)
 
@@ -37,7 +38,11 @@ fi
 API_LEVEL=$(./ndk-pkg info "$1" api-min)
 
 if [ -z "$API_LEVEL" ] ; then
-    API_LEVEL=21
+    if [ "$USE_SWIFT" = 1 ] ; then
+        API_LEVEL=28
+    else
+        API_LEVEL=21
+    fi
 fi
 
 printf '%s\n' "$API_LEVEL"
