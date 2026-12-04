@@ -20,4 +20,4 @@ install: |
         -DUSE_BUNDLED_ZLIB=OFF \
         -DREGEX_BACKEND=pcre2
 
-dotweak: gsed -i -e '/^Libs.private:/d' -e 's|openssl|libllhttp|' -e 's|zlib|libiconv|' lib/pkgconfig/libgit2.pc
+dotweak: gsed -i -e '/^Libs.private:/d' -e 's|openssl|openssl libllhttp|' -e 's|zlib|libiconv|' lib/pkgconfig/libgit2.pc
