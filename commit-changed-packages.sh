@@ -9,10 +9,6 @@ COLOR_BLUE='\033[0;94m'
 COLOR_PURPLE='\033[0;35m'
 COLOR_OFF='\033[0m'
 
-echo() {
-    printf '%s\n' "$*"
-}
-
 run() {
     printf '%b\n' "${COLOR_PURPLE}==>${COLOR_OFF} ${COLOR_GREEN}$*${COLOR_OFF}" >&2
     "$@"
@@ -30,9 +26,9 @@ addnew() {
         VERSION=" $VERSION"
     fi
 
-    echo '\n=====================================================>\n'
+    printf '\n=====================================================>\n\n'
 
-    echo "addnew package ${1%.yml}$VERSION\n"
+    printf "addnew package ${1%.yml}$VERSION\n\n"
 
     bat --language=diff --paging=never --color=always --theme=Dracula --style=plain "$1"
 
@@ -99,9 +95,9 @@ update() {
         fi
     fi
 
-    echo '\n=====================================================>\n'
+    printf '\n=====================================================>\n\n'
 
-    echo "update package ${1%.yml}$VERSION\n"
+    printf "update package ${1%.yml}$VERSION\n\n"
 
     git diff -U0 "$1" | grep -E '^[+-]' | grep -vE '^(---|\+\+\+)' | bat --language=diff --paging=never --color=always --theme=Dracula --style=plain
 
@@ -109,7 +105,7 @@ update() {
         return
     fi
 
-    echo
+    printf '\n'
 
     run git add "$1"
     run git commit -m "update package ${1%.yml}$VERSION"
