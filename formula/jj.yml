@@ -1,6 +1,6 @@
 summary: A git-compatible distributed version control system
-src-url: https://github.com/jj-vcs/jj/archive/refs/tags/v0.47.1.tar.gz
-src-sha: 838fb5ddbf474ccee6639ce68835cedf88c8285b5c812599c56688286fb0b7a6
+src-url: https://github.com/jj-vcs/jj/archive/refs/tags/v0.48.0.tar.gz
+src-sha: 2d93a81fdec6ea90e40dc50f781bbdab0b91cfbf47724b37ffdfec23f8b71a52
 license: Apache-2.0
 dep-pkg: libopenssl libz
 install: cargow install --path cli
