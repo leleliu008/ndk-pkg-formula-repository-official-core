@@ -1,0 +1,9 @@
+summary: Ogg Vorbis CODEC tools
+src-url: https://github.com/xiph/vorbis-tools/archive/refs/tags/v1.4.3.tar.gz
+src-sha: 17855be358ca9bafb91ab815220b644300678094aead2fcef83a8e86eb3d8b46
+license: LGPL-2.0-or-later GPL-2.0-or-later GPL-2.0-only
+dep-pkg: libvorbis libflac libao libcurl libiconv
+dep-upp: libtool
+bsystem: autotools
+ccflags: -std=gnu17
+install: configure --disable-ogg123
