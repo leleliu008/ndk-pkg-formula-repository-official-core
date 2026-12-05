@@ -1,0 +1,14 @@
+summary: Pluggable terminal workspace, with terminal multiplexer as the base feature
+web-url: https://zellij.dev
+src-url: https://github.com/zellij-org/zellij/archive/refs/tags/v0.46.1.tar.gz
+src-sha: f512621f3f54970ba46fc736e0f6581a438db9da1e5c3a8b69b314296f938a80
+license: MIT
+dep-pkg: libopenssl@3 libz
+
+# https://github.com/aws/aws-lc-rs/issues/899
+prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
+
+install: cargow install --no-default-features --features plugins_from_target,web_server_capability
+
+# pty.h int openpty(int* _Nonnull __pty_fd, int* _Nonnull __tty_fd, char* _Nullable __tty_name, const struct termios* _Nullable __termios_ptr, const struct winsize* _Nullable __winsize_ptr) __INTRODUCED_IN(23);
+api-min: 23
