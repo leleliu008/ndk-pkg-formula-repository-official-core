@@ -1,7 +1,7 @@
 summary: A fast, small, safe, gradually typed embeddable scripting language derived from Lua
 web-url: https://luau-lang.org
-src-url: https://github.com/luau-lang/luau/archive/refs/tags/0.748.tar.gz
-src-sha: 810b13d1480a7a2efa66fe356d7e551d2ba3548823a69a4df5a6597f2beb35e5
+src-url: https://github.com/luau-lang/luau/archive/refs/tags/0.749.tar.gz
+src-sha: ba0305786382ea428a79cf6db3a89fef7ae56e129e188cd7d0d791949c21f031
 license: MIT
 
 install: |
