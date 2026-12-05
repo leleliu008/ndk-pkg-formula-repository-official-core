@@ -1,0 +1,9 @@
+summary: Library for building efficient parsers
+git-url: https://git.netsurf-browser.org/libparserutils.git
+web-url: https://www.netsurf-browser.org/projects/libparserutils/
+src-url: https://download.netsurf-browser.org/libs/releases/libparserutils-0.2.5-src.tar.gz
+src-sha: 317ed5c718f17927b5721974bae5de32c3fd6d055db131ad31b4312a032ed139
+license: MIT
+dep-pkg: libiconv
+dep-lib: -liconv
+bsystem: netsurf
