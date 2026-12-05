@@ -1,6 +1,6 @@
 summary: An extremely fast Python package and project manager, written in Rust
-src-url: https://github.com/astral-sh/uv/archive/refs/tags/0.13.12.tar.gz
-src-sha: da8b6683ba5b78de390e6a1196858d283e908020f251b0c6ba293dcaa0b038aa
+src-url: https://github.com/astral-sh/uv/archive/refs/tags/0.13.13.tar.gz
+src-sha: 8243b73db97f8f05703cfbae89e35934ebde62e4c4f6d1bc7741f77adf36f9ec
 license: Apache-2.0 MIT
 prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
 install: cargow install --locked --path crates/uv
