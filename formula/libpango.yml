@@ -1,7 +1,7 @@
 summary: library for laying out and rendering of text, with an emphasis on internationalization
 web-url: https://www.pango.org/
-src-url: https://download.gnome.org/sources/pango/1.58/pango-1.58.2.tar.xz
-src-sha: 342385b6ca3b7c73455d7c80a13b7dbe4489e00bc3bd4c5bd6ed4dce421e374a
+src-url: https://download.gnome.org/sources/pango/1.58/pango-1.58.3.tar.xz
+src-sha: bab2411e28bfa926997be9846761ca67f6eb333f57d3bd6ef27fc576f9a38aac
 license: LGPL-2.0-or-later
 dep-pkg: libcairo libfribidi libharfbuzz
 dep-upp: glib-tools
