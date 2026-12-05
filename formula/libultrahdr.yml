@@ -1,0 +1,16 @@
+summary: Reference codec for the Ultra HDR format
+web-url: https://developer.android.com/media/platform/hdr-image-format
+src-url: https://github.com/google/libultrahdr/archive/refs/tags/v2.0.2.tar.gz
+src-sha: aa8d193bb887c348c419780511dd03b374f4e07af8812b6d3f80c8537cf1ef2c
+license: Apache-2.0
+dep-pkg: libjpeg-turbo
+
+dopatch: gsed -i 's|CMAKE_CROSSCOMPILING AND UHDR_ENABLE_INSTALL|FALSE|' CMakeLists.txt
+
+install: |
+    cmakew \
+        -DUHDR_BUILD_DEPS=FALSE \
+        -DUHDR_BUILD_TESTS=FALSE \
+        -DUHDR_BUILD_FUZZERS=FALSE \
+        -DUHDR_BUILD_EXAMPLES=FALSE \
+        -DUHDR_BUILD_BENCHMARK=FALSE
