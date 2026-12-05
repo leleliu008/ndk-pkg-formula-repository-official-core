@@ -1,6 +1,6 @@
 summary: Cargo subcommand to easily use LLVM source-based code coverage
 git-url: https://github.com/taiki-e/cargo-llvm-cov
-src-url: https://static.crates.io/crates/cargo-llvm-cov/cargo-llvm-cov-0.9.2.crate
-src-sha: 079b7461474a8fc030a9f7c8b00bdc7fa3e70bd69e408dbab156fdd7899b871e
+src-url: https://static.crates.io/crates/cargo-llvm-cov/cargo-llvm-cov-0.9.3.crate
+src-sha: 842177e9909d4e681ec04d907ed2f44001999be0d306525d2135e50966c8a245
 license: Apache-2.0 MIT
 bsystem: cargo
