@@ -1,7 +1,7 @@
 summary: A super-fast Rust-based JavaScript/TypeScript compiler
 web-url: https://swc.rs
-src-url: https://github.com/swc-project/swc/archive/refs/tags/v1.16.22.tar.gz
-src-sha: 11e82b947cd2e819dd988c740c5c3f3409cfcaaaec3ab686374774355b912aa6
+src-url: https://github.com/swc-project/swc/archive/refs/tags/v1.16.30.tar.gz
+src-sha: 2172d230894423328867d04af3b2075c8b9a49e1ab5fc4f9714d19c67cf05e62
 license: Apache-2.0
 prepare: run rm .cargo/config.toml
 install: cargow install --path crates/swc_cli_impl
