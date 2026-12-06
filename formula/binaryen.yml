@@ -1,6 +1,6 @@
 summary: Compiler infrastructure and toolchain library for WebAssembly
 web-url: https://webassembly.org/
-src-url: https://github.com/WebAssembly/binaryen/archive/refs/tags/version_133.tar.gz
-src-sha: 2f3e3d9edc56751499571da073a8a81943ca3fcbc08a945d2c619a7a1d4eb88b
+src-url: https://github.com/WebAssembly/binaryen/archive/refs/tags/version_134.tar.gz
+src-sha: 009e0f68a5a9a688f56c78e0af1610b47cfb7439d7e2eee7791deb63c8eddbcd
 license: Apache-2.0
-install: cmakew -DBUILD_TESTS=OFF -DBUILD_STATIC_LIB=ON
+install: cmakew -DBUILD_TESTS=OFF -DBUILD_TOOLS=ON -DBUILD_SHARED_LIBS=OFF
