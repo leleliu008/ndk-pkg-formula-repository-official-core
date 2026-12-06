@@ -1,7 +1,7 @@
 summary: An extraordinarily fast, memory-efficient, memory-mapped, key-value database
 web-url: https://symas.com/lmdb
-src-url: https://github.com/openldap/openldap/archive/refs/tags/LMDB_1.0.3.tar.gz
-src-sha: e2d6d9985a16d7ce6bbf5e97c7099c50e38950ee98a7dd8e30c82b74eb9ee382
+src-url: https://github.com/openldap/openldap/archive/refs/tags/LMDB_1.0.4.tar.gz
+src-sha: 4d90544e2cbd45797fb6386ab9145523c8cf5d756d6902799d748b6189cc3f4c
 license: OLDAP-2.8
 
 bscript: libraries/liblmdb
