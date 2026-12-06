@@ -1,13 +1,19 @@
 pkgtype: exe+lib
 summary: Implementation of the OpenAL 3D audio API
 web-url: https://openal-soft.org/
-src-url: https://github.com/kcat/openal-soft/archive/refs/tags/1.23.1.tar.gz
-src-sha: dfddf3a1f61059853c625b7bb03de8433b455f2f79f89548cbcbd5edca3d4a4a
+src-url: https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz
+src-sha: fb27e5839aa11f0e5b9d33756965291fad5d6909ab928ea1f796f4a1a6877894
 license: LGPL-2.0-or-later
+
+prepare: export ANDROID_NDK_COMPILER_ARGS='-Qunused-arguments'
+
 install: |
     cmakew \
         -DALSOFT_UTILS=ON \
+        -DALSOFT_TESTS=OFF \
         -DALSOFT_EXAMPLES=OFF \
         -DALSOFT_BACKEND_PORTAUDIO=OFF \
         -DALSOFT_BACKEND_PULSEAUDIO=OFF \
-        -DALSOFT_MIDI_FLUIDSYNTH=OFF
+        -DALSOFT_MIDI_FLUIDSYNTH=OFF \
+        -DALSOFT_REQUIRE_COREAUDIO=OFF \
+        -DCMAKE_CXX_COMPILER_CLANG_SCAN_DEPS="$ANDROID_NDK_TOOLCHAIN_BIND/clang-scan-deps"
