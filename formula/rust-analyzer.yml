@@ -1,7 +1,7 @@
 summary: A Rust compiler front-end for IDEs
 web-url: https://rust-analyzer.github.io/
-src-url: https://github.com/rust-analyzer/rust-analyzer/archive/refs/tags/2026-11-23.tar.gz
-src-sha: 04c94c7a36c3793681aebee0085192e082b4bf8d206d42b64123c2143d7d5868
-version: 2026-11-23
+src-url: https://github.com/rust-analyzer/rust-analyzer/archive/refs/tags/2026-11-30.tar.gz
+src-sha: 886d2e215d9ea3e72e1d3f4ebf312dc979bbea62ab1c5e19b701194e2a504842
+version: 2026-11-30
 license: Apache-2.0
 install: cargow install --locked --path crates/rust-analyzer
