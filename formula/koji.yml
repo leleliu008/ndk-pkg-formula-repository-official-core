@@ -1,0 +1,5 @@
+summary: An interactive CLI for creating conventional commits
+src-url: https://github.com/cococonscious/koji/archive/refs/tags/v3.4.0.tar.gz
+src-sha: 3d428fe87cb163128b79730d396ae42f408ea1a035e11174de0ac84e63469639
+license: MIT
+bsystem: cargo
