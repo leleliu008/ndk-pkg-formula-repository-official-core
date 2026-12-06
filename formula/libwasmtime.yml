@@ -1,8 +1,8 @@
 summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
 web-url: https://wasmtime.dev/
 git-url: https://github.com/bytecodealliance/wasmtime
-git-sha: 32656dc4873fcec5c8662aa937bd01acda3b2e85
-version: 51.0.0
+git-sha: af889753ac9218cb98eb0ed3ffd5e26ee8650c3e
+version: 51.0.1
 license: Apache-2.0
 bsystem: cargo cmake
 
