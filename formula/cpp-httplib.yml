@@ -1,6 +1,6 @@
 summary: C++ header-only HTTP/HTTPS server and client library
-src-url: https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.69.0.tar.gz
-src-sha: b3c60c5bc4c86dfa5b84281229d31c5ac975bc1b99707104fa912f9982e342f1
+src-url: https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.70.0.tar.gz
+src-sha: 8692d235059c79e96967688f172e9db0ae3a3aebceeeadbe8606f28418775a48
 license: MIT
 dep-pkg: libz libbrotli libopenssl
 install: |
