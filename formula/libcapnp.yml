@@ -1,0 +1,10 @@
+summary: Data interchange format and capability-based RPC system
+web-url: https://capnproto.org/
+src-url: https://github.com/capnproto/capnproto/archive/refs/tags/v1.5.0.tar.gz
+src-sha: d5ebdf858e9885c33d4b3f765006d68bd66e9b002bf4d607ff4317ef9c1aac6a
+license: MIT
+dep-pkg: libz libopenssl
+install: cmakew 2 -DCMAKE_CXX_STANDARD=20
+
+# signal.h int sigtimedwait(const sigset_t* _Nonnull __set, siginfo_t* _Nullable __info, const struct timespec* _Nullable __timeout) __INTRODUCED_IN(23);
+api-min: 23
