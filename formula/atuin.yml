@@ -1,0 +1,11 @@
+summary: Improved shell history for zsh, bash, fish, nushell
+src-url: https://github.com/atuinsh/atuin/releases/download/v18.26.0/source.tar.gz
+src-sha: 65e6519b521220976867d5dedd00b38ba1fdf6a5109ade08c4225d62b3ec344a
+version: 18.26.0
+license: MIT
+dep-pkg: libopenssl
+
+install: cargow install --locked --path crates/atuin
+
+# pty.h int openpty(int* _Nonnull __pty_fd, int* _Nonnull __tty_fd, char* _Nullable __tty_name, const struct termios* _Nullable __termios_ptr, const struct winsize* _Nullable __winsize_ptr) __INTRODUCED_IN(23);
+api-min: 23
