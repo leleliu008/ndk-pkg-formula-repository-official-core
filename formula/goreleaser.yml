@@ -1,6 +1,6 @@
 summary: Deliver Go binaries as fast and easily as possible
 web-url: https://goreleaser.com/
-src-url: https://github.com/goreleaser/goreleaser/archive/refs/tags/v2.20.4.tar.gz
-src-sha: cb60343f1c7b3e901a152b376768c9efcfd92da355215fc901f57fa3b6684f3b
+src-url: https://github.com/goreleaser/goreleaser/archive/refs/tags/v2.20.5.tar.gz
+src-sha: 11a412cfa4e097f3343c13e8bf213ae1ff5b835432d1528a13d9f9e00e8ef709
 license: MIT
 install: gow -X main.version=$PACKAGE_VERSION -X main.commit=$PACKAGE_GIT_SHA -X main.builtBy=ndk-pkg
