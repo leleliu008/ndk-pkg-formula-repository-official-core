@@ -1,6 +1,6 @@
 summary: A high-performance theorem prover
-src-url: https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.2.tar.gz
-src-sha: 3b9192890bf758a46744061bb05222112b21d61c97c7966f31451d6c4c4c7c71
+src-url: https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.5.0.tar.gz
+src-sha: 9de78863789c12a2ff50e6498634aee51590b022593cddbf03c5b645c53c9ff2
 license: MIT
 dep-upp: python3
 
