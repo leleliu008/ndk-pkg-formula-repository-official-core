@@ -1,6 +1,6 @@
 summary: A beautiful and reliable code formatter for Typst
 web-url: https://enter-tainer.github.io/typstyle/
-src-url: https://github.com/typstyle-rs/typstyle/archive/refs/tags/v0.15.3.tar.gz
-src-sha: 8ce0c4a86c2478a6f0d840952f5076d7ef242b76e944096c60be98b604269dc6
+src-url: https://github.com/typstyle-rs/typstyle/archive/refs/tags/v0.15.4.tar.gz
+src-sha: 80a5e7f1042bdd6fd4c4979c34ade7ce547a6b25dbd97273291358b91f0d9b55
 license: Apache-2.0
 install: cargow install --locked --path crates/typstyle
