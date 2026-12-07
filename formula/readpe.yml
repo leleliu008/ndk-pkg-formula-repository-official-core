@@ -1,0 +1,14 @@
+pkgtype: exe+lib
+summary: A command-line tool to analyze Portable Executables
+src-url: https://github.com/mentebinaria/readpe/archive/refs/tags/v0.85.1.tar.gz
+src-sha: 3218099d94c81488a4b042d86f64a4076835e1f2f2aff8ed4d58f01c20567507
+license: GPL-2.0-or-later
+dep-pkg: libopenssl
+
+install: |
+    gmakew clean
+    gmakew         PLATFORM_OS=Linux prefix="$PACKAGE_INSTALL_DIR"
+    gmakew install PLATFORM_OS=Linux prefix="$PACKAGE_INSTALL_DIR"
+
+# string.h char* _Nonnull strerror_r(int __errno_value, char* _Nullable __buf, size_t __n) __RENAME(__gnu_strerror_r) __INTRODUCED_IN(23);
+api-min: 23
