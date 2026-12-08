@@ -1,5 +1,5 @@
 summary: Fast and multi-purpose HTTP toolkit
-src-url: https://github.com/projectdiscovery/httpx/archive/refs/tags/v1.13.0.tar.gz
-src-sha: 725fb9a9b3ca38ba160bd6dc2f644a7357abef7466d2ef102f83c10ad2521ba5
+src-url: https://github.com/projectdiscovery/httpx/archive/refs/tags/v1.13.1.tar.gz
+src-sha: 5328233f37ca60c7078a9113f43794ada660b7af76b3db59d5d29c917923a5c0
 license: MIT
 install: gow ./cmd/httpx
