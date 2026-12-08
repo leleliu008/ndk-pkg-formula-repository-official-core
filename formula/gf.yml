@@ -1,7 +1,7 @@
 summary: App development framework of Golang
 web-url: https://goframe.org
-src-url: https://github.com/gogf/gf/archive/refs/tags/v2.10.6.tar.gz
-src-sha: d3617fd80f4a697702b4a0136201d39e45f1ab7872f5f57b4b6e893896b078fb
+src-url: https://github.com/gogf/gf/archive/refs/tags/v2.10.7.tar.gz
+src-sha: 8be2a944762b0ed682a6dff94d73d54e7d618a7770accd4dbfa573caf3a9eee6
 license: MIT
 bsystem: go
 bscript: cmd/gf
