@@ -1,6 +1,6 @@
 summary: A collection of reusable C++ library artifacts developed at Facebook
-src-url: https://github.com/facebook/folly/archive/refs/tags/v2026.10.26.00.tar.gz
-src-sha: b47fe04b804adfb51c65cda6b171505e67b9d1d69621106e54697821d1bf7ebc
+src-url: https://github.com/meta/folly/archive/refs/tags/v2026.12.07.00.tar.gz
+src-sha: c34623572c60801282a6fd5ef46c5915e6680ed6ec3677fce356dcd71052126e
 license: Apache-2.0
 dep-pkg: boost fastfloat libfmt libglog libevent liblz4 libsnappy libsodium libdouble-conversion
 
