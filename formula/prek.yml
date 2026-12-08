@@ -1,6 +1,6 @@
 summary: Pre-commit re-implemented in Rust
-src-url: https://github.com/j178/prek/archive/refs/tags/v0.6.0.tar.gz
-src-sha: 6a18ae8d457f465c78ad1ce5a3e7c2ea88c09bf0bb11940edb86d52cf3b7e750
+src-url: https://github.com/j178/prek/archive/refs/tags/v0.6.1.tar.gz
+src-sha: fcd17ad7f9acbaeb6053153f394ce161d53a266157fb859be03fc0a397cb11ee
 license: MIT
 prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
 install: cargow install --path crates/prek
