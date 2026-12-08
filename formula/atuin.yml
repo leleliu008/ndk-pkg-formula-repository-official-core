@@ -5,6 +5,10 @@ version: 18.26.0
 license: MIT
 dep-pkg: libopenssl
 
+dep-lib: -lc++abi
+
+prepare: export CXXSTDLIB='c++_static'
+
 install: cargow install --locked --path crates/atuin
 
 # pty.h int openpty(int* _Nonnull __pty_fd, int* _Nonnull __tty_fd, char* _Nullable __tty_name, const struct termios* _Nullable __termios_ptr, const struct winsize* _Nullable __winsize_ptr) __INTRODUCED_IN(23);
