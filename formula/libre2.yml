@@ -1,7 +1,7 @@
 summary: Alternative to backtracking PCRE-style regular expression engines
-src-url: https://github.com/google/re2/releases/download/2025-11-05/re2-2025-11-05.tar.gz
-src-sha: 87f6029d2f6de8aa023654240a03ada90e876ce9a4676e258dd01ea4c26ffd67
-version: 2025.11.05
+src-url: https://github.com/google/re2/releases/download/2026-12-08/re2-2026-12-08.tar.gz
+src-sha: d1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e
+version: 2026.12.08
 license: BSD-3-Clause
 dep-pkg: abseil
 install: cmakew 2 -DRE2_BUILD_TESTING=OFF
