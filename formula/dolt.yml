@@ -1,6 +1,6 @@
 summary: Git for Data
-src-url: https://github.com/dolthub/dolt/archive/refs/tags/v2.8.0.tar.gz
-src-sha: 733cbb1cc7cdad8ea539524b0978a354ecf5743d43d93b362c7ea79a48d9d5dd
+src-url: https://github.com/dolthub/dolt/archive/refs/tags/v2.8.2.tar.gz
+src-sha: 6eb8ea583a5a30524c1d886f57e0da7244c8d4e5bd1fccd94fdc0686fc2832b8
 license: Apache-2.0
 dep-pkg: libicu
 bscript: go
