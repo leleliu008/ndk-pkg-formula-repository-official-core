@@ -1,9 +1,9 @@
 pkgtype: exe+lib
 summary: Tools and libraries to manipulate images in many formats
 web-url: https://imagemagick.org/
-src-url: https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36.7z
-src-sha: a954685c1272e629cae8c546338309430851fee0878a7c3d7b9eaa5f6efb495c
-version: 7.1.2.36
+src-url: https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz
+src-sha: c90991757eaff744e6a03be56a6ecbce5d72447f009b1e2e742edaabfab4137f
+version: 7.1.2.37
 license: ImageMagick
 dep-pkg: ghostscript libheif liblqr libltdl
 
