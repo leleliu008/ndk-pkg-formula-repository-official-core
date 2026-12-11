@@ -1,5 +1,5 @@
 summary: A Rust implementation of Minisign
-src-url: https://github.com/jedisct1/rsign2/archive/refs/tags/0.6.5.tar.gz
-src-sha: 55276179a1f4223217e2621f1bfe6ee5473e8ed686375cc8e5808f8d996de05e
+src-url: https://github.com/jedisct1/rsign2/archive/refs/tags/0.7.0.tar.gz
+src-sha: 380085bc250d89f6bc87ac6dda64be85a66f67b19af7bea396d23cde3efe6228
 license: MIT
 bsystem: cargo
