@@ -1,7 +1,7 @@
 summary: A fast and flexible static site generator
 web-url: https://gohugo.io/
-src-url: https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.0.tar.gz
-src-sha: 5d9652e77caa7701f7dbe0595949d389f8c49e1a71680f83240f554f45fa0606
+src-url: https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.1.tar.gz
+src-sha: 40a7df2aa70cd57037ef6f4fefd38f6a7b57e116beba8eba23583e1800f1b8ce
 license: Apache-2.0
 install: |
     export CGO_ENABLED=1
