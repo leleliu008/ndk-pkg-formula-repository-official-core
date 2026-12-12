@@ -1,7 +1,7 @@
 pkgtype: lib
 summary: General-purpose cryptographic library
-src-url: https://github.com/aws/aws-lc/archive/refs/tags/v5.16.0.tar.gz
-src-sha: 6afc782dc7434ec3fff20d4d725e8980fdadb028924f3bc5771874d823eb54bb
+src-url: https://github.com/aws/aws-lc/archive/refs/tags/v5.17.0.tar.gz
+src-sha: c3b70500ed9e693ee9174bf5eb6a0c56210ceed7389dd4b72d0ad1a707836ff5
 license: Apache-2.0 ISC OpenSSL MIT BSD-3-Clause
 dep-upp: perl golang
 install: cmakew 2
