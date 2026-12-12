@@ -1,7 +1,7 @@
 summary: Syntax-aware linter for prose
 web-url: https://vale.sh/
-src-url: https://github.com/vale-cli/vale/archive/refs/tags/v3.30.0.tar.gz
-src-sha: d419a3022d3107748ab1dcd6ba579b414a67046aced1998af90ae588dd2c748c
+src-url: https://github.com/vale-cli/vale/archive/refs/tags/v3.31.0.tar.gz
+src-sha: 9c304571bedd8a244e4b2cc95b8ce591a40a0aa831add6bd3dc4a0dc4493892a
 license: MIT
 prepare: export CGO_ENABLED=1
 install: gow -X main.version=$PACKAGE_VERSION ./cmd/vale
