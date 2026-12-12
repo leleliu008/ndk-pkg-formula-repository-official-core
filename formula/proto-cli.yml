@@ -1,7 +1,7 @@
 summary: A multi-language version manager, a unified toolchain
 web-url: https://moonrepo.dev/proto
-src-url: https://github.com/moonrepo/proto/archive/refs/tags/v0.64.2.tar.gz
-src-sha: 1a10ca064995bcd7850c29dbb4d985e1ccbbfa7f8d8dc49f32aae4c046cd2291
+src-url: https://github.com/moonrepo/proto/archive/refs/tags/v0.65.0.tar.gz
+src-sha: d1dfd8d311090166850e59fdbab08f53b39c0b240b860c490def639376863db4
 license: MIT
 prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
 install: cargow install --locked --path crates/cli
