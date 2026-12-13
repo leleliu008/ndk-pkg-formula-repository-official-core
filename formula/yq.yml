@@ -1,6 +1,6 @@
 summary: A lightweight and portable command-line YAML processor
 web-url: https://mikefarah.gitbook.io/yq
-src-url: https://github.com/mikefarah/yq/archive/refs/tags/v4.54.3.tar.gz
-src-sha: 93143d49b2a3bd6cb723477f585366b29f70c636af4653191d61b49b0c47de7f
+src-url: https://github.com/mikefarah/yq/archive/refs/tags/v4.55.1.tar.gz
+src-sha: 5b1d6a76c9e2f86dc7b8440605de6416701fcfcd0749ddf98aef5dbd9dd16678
 license: MIT
 bsystem: go
