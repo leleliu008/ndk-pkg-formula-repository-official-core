@@ -1,7 +1,7 @@
 summary: New way to see and navigate directory trees
 web-url: https://dystroy.org/broot/
-src-url: https://github.com/Canop/broot/archive/refs/tags/v1.62.0.tar.gz
-src-sha: 7c3445a6eef45fe67fe2e1f4e0e1f9dca796237d6303615e31b07798cc1716ba
+src-url: https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz
+src-sha: e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a
 license: MIT
 dep-pkg: libgetloadavg libz
 bsystem: cargo
