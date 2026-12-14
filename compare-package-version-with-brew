@@ -244,7 +244,7 @@ GIT_TAG_NEW=$GIT_TAG_NEW
 GIT_SHA_NEW=$GIT_SHA_NEW
 EOF
 
-                I="$(($I + 1))"
+                I="$((I + 1))"
 
                 echo "I=$I"
 
@@ -330,7 +330,7 @@ SRC_URL_NEW=$SRC_URL_NEW
 SRC_SHA_NEW=$SRC_SHA_NEW
 EOF
 
-            I="$(($I + 1))"
+            I="$((I + 1))"
 
             echo "I=$I"
 
@@ -423,7 +423,7 @@ VERSION_NEW=$LATEST_RELEASE_VERSION
 SRC_URL_NEW=$SRC_URL_NEW
 SRC_SHA_NEW=$SRC_SHA_NEW
 EOF
-            I="$(($I + 1))"
+            I="$((I + 1))"
 
             echo "I=$I"
 
@@ -487,7 +487,7 @@ VERSION_NEW=$LATEST_RELEASE_VERSION
 SRC_URL_NEW=$SRC_URL_NEW
 SRC_SHA_NEW=$SRC_SHA_NEW
 EOF
-            I="$(($I + 1))"
+            I="$((I + 1))"
 
             echo "I=$I"
 

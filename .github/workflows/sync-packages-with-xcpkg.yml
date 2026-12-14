@@ -7,7 +7,10 @@ on:
     - cron: '0 23 * * *'
 
 jobs:
+
   find-new-packages:
+
+    if: false
 
     runs-on: ubuntu-latest
 
@@ -35,7 +38,7 @@ jobs:
 
               mv "$f" .
 
-              I="$(($I + 1))"
+              I="$((I + 1))"
 
               if [ "$I" -eq 256 ] ; then
                   exit
