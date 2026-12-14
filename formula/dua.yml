@@ -1,5 +1,5 @@
 summary: A fast disk usage analyzer
-src-url: https://github.com/Byron/dua-cli/archive/refs/tags/v3.1.1.tar.gz
-src-sha: 772c589e0c7b016446b2261849d4b9d629197bd37193d2ca62935f145a54143a
+src-url: https://github.com/Byron/dua-cli/archive/refs/tags/v3.2.0.tar.gz
+src-sha: d7ad7bb2c70ce81ec4758e1076c27a33fce0ceaf3cc03278f821572cd2763c34
 license: MIT
 install: cargow install --no-default-features --features tui-crossplatform
