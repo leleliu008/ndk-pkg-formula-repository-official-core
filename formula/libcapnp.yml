@@ -1,7 +1,7 @@
 summary: Data interchange format and capability-based RPC system
 web-url: https://capnproto.org/
-src-url: https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.0.tar.gz
-src-sha: 0d2e4bea0a07566cc610530ec361662d1d0ff6be99e9de8adcf9d48a3c96e3db
+src-url: https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.1.tar.gz
+src-sha: b293b30426b0cb7cf528a24c118ba484aaf9fbed887b723aded02ce4f369bfa2
 license: MIT
 dep-pkg: libz libopenssl
 install: cmakew 2 -DCMAKE_CXX_STANDARD=20
