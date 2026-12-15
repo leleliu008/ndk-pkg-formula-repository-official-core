@@ -1,5 +1,5 @@
 summary: A command-line tool that allows you to easily and securely send files from one computer to another
-src-url: https://github.com/schollz/croc/archive/refs/tags/v11.7.2.tar.gz
-src-sha: c1da05749622cc3fdf9a16f793c2714fb23ce6faf8eef13607bb69b7770996d6
+src-url: https://github.com/schollz/croc/archive/refs/tags/v11.7.3.tar.gz
+src-sha: 6c7d4e526bc85d6cccb767c98fe130889dfd43567ee74add4d742da3885e3571
 license: MIT
 bsystem: go
