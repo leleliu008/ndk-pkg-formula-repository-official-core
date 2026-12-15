@@ -21,3 +21,6 @@ install: |
         --with-libevent="$libevent_INSTALL_DIR" \
         --with-libnghttp2="$libnghttp2_INSTALL_DIR" \
         ac_cv_prog_AR="$AR"
+
+# pthread.h int pthread_spin_lock(pthread_spinlock_t* _Nonnull __spinlock) __INTRODUCED_IN(24);
+api-min: 24
