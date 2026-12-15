@@ -17,3 +17,6 @@ install: |
         --without-x \
         --without-qt \
         --without-latex
+
+# # keep in sync with libcerf
+api-min: 23
