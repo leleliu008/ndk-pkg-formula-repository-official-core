@@ -4,6 +4,8 @@ src-sha: b8e72182b2ec96a3574e2998c47b7aaa64cc20ce000d8e9ac313cc07cecf28c7
 license: GPL-3.0-or-later
 ppflags: -D__USE_FORTIFY_LEVEL=0
 
+dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
+
 install: |
     configure \
         --program-prefix=g \
@@ -13,9 +15,3 @@ install: |
         --disable-assert
 
 dotweak: ln -s gsed bin/sed
-
-# no member named '_p' in 'struct __sFILE'  return fp->_p - fp->_bf._base;
-# https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/stdio.h.html
-# https://github.com/android/ndk/issues/513
-# https://github.com/innogames/android-ndk/blob/master/platforms/android-23/arch-arm/usr/include/stdio.h
-api-min: 23
