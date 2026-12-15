@@ -4,6 +4,8 @@ src-sha: 545886cf57fa88a65e967fbf705903d7fcb2567c82c7342493e82e8d7b1a210b
 license: GPL-3.0-or-later
 bsystem: configure
 
+dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
+
 prepare: |
     if [ "$TARGET_PLATFORM_ARCH" = 'i686' ] ; then
         export DEFS=NO_ASM
