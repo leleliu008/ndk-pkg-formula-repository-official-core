@@ -10,3 +10,6 @@ install: |
     do
         gow ./cmd/$item
     done
+
+# pthread_barrier_t
+api-min: 24
