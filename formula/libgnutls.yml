@@ -20,7 +20,3 @@ install: |
         --disable-guile \
         --without-gcov \
         --without-p11-kit
-
-# no member named '_p' in 'struct __sFILE'
-#  return fp->_p - fp->_bf._base;
-#api-min: 24
