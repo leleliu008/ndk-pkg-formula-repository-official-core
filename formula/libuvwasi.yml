@@ -6,3 +6,6 @@ dep-pkg: libuv
 bsystem: cmake
 
 dotweak: gsed -i 's|LibUV|libuv|' lib/cmake/uvwasi/uvwasiConfig.cmake
+
+# keep in sync with libuv
+api-min: 24
