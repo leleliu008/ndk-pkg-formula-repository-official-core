@@ -1,6 +1,6 @@
 summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
-src-url: https://github.com/Lifailon/lazyjournal/archive/refs/tags/0.8.8.tar.gz
-src-sha: 1c6a9b66fa53dec4a379ae0d9a8d4de706f31a79e0b7a05a1c8116d1ec0b45bb
+src-url: https://github.com/Lifailon/lazyjournal/archive/refs/tags/0.8.9.tar.gz
+src-sha: 3390fdee6cd5739c926d70e2348c54bff909c7dd7b963142173d5150935b1874
 license: MIT
 install: |
     gow \
