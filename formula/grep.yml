@@ -11,9 +11,3 @@ install: |
         --with-included-regex
 
 dotweak: gsed -i 's|bash|sh|' bin/[ef]grep
-
-# no member named '_p' in 'struct __sFILE'  return fp->_p - fp->_bf._base;
-# https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/stdio.h.html
-# https://github.com/android/ndk/issues/513
-# https://github.com/innogames/android-ndk/blob/master/platforms/android-23/arch-arm/usr/include/stdio.h
-api-min: 23
