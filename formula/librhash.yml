@@ -1,7 +1,7 @@
 summary: Library for computing and verifying hash sums of files
 web-url: http://rhash.sourceforge.net
-src-url: https://github.com/rhash/RHash/archive/v1.4.6.tar.gz
-src-sha: 9f6019cfeeae8ace7067ad22da4e4f857bb2cfa6c2deaa2258f55b2227ec937a
+src-url: https://github.com/rhash/RHash/archive/v1.4.7.tar.gz
+src-sha: fd0c9a540a542dfbdd3474edc2e15f4f77bc91db778e2581f6a2a80f1f5c82c6
 license: 0BSD
 bsystem: gmake
 
