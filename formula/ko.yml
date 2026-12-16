@@ -1,6 +1,6 @@
 summary: A simple, fast container image builder for Go applications
 web-url: https://ko.build
-src-url: https://github.com/ko-build/ko/archive/refs/tags/v0.19.1.tar.gz
-src-sha: 7accc1f4ad074285086573b084387bef5871872ef16e3f292d5818a99e4feeae
+src-url: https://github.com/ko-build/ko/archive/refs/tags/v0.19.2.tar.gz
+src-sha: fd032016f8f121f39908302e9bb5bb5e2458c894ea8eb0aa9fc1a440c3ca4eb0
 license: Apache-2.0
 install: gow -X github.com/google/ko/pkg/commands.Version=$PACKAGE_VERSION
