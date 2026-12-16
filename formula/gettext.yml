@@ -7,8 +7,6 @@ dep-pkg: libncurses libunistring libxml2
 fix-url: https://raw.githubusercontent.com/leleliu008/patches/refs/heads/master/gettext-1.0-fix-syntax-error.patch
 fix-sha: fa6a95a0ad332150580257bf55d5575aadd71884a0cf6b180f071296586f83bb
 
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: |
     configure \
         --without-included-libxml \

@@ -3,8 +3,6 @@ src-url: https://ftp.gnu.org/gnu/m4/m4-1.4.21.tar.xz
 src-sha: f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66
 license: GPL-3.0-or-later
 
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: |
     configure \
         --program-prefix=g \

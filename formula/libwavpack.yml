@@ -3,7 +3,4 @@ git-url: https://github.com/dbry/WavPack
 src-url: https://www.wavpack.com/wavpack-5.9.0.tar.xz
 src-sha: b5291bc4e6d69ebbd3da3800c5bf4a70f19bb92679b23e09b3b612c1e648d1ff
 license: BSD-3-Clause
-
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: configure --disable-tests --disable-apps --disable-man

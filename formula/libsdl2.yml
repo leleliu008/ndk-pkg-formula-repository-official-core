@@ -3,7 +3,4 @@ git-url: https://github.com/libsdl-org/SDL
 src-url: https://www.libsdl.org/release/SDL2-2.30.9.tar.gz
 src-sha: 24b574f71c87a763f50704bbb630cbe38298d544a1f890f099a4696b1d6beba4
 license: Zlib
-
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: cmakew -DSDL_STATIC=ON -DSDL_SHARED=ON

@@ -4,8 +4,6 @@ src-sha: b8e72182b2ec96a3574e2998c47b7aaa64cc20ce000d8e9ac313cc07cecf28c7
 license: GPL-3.0-or-later
 ppflags: -D__USE_FORTIFY_LEVEL=0
 
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: |
     configure \
         --program-prefix=g \

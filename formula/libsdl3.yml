@@ -3,7 +3,4 @@ web-url: https://www.libsdl.org/
 src-url: https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.tar.gz
 src-sha: 60311d7eb782ba4db8dcf29c01c25e04071973a464a31dd96016dcdbe3ec9427
 license: Zlib
-
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: cmakew -DSDL_STATIC=ON -DSDL_SHARED=ON

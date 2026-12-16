@@ -11,8 +11,6 @@ dopatch: |
         gsed -i -e '/^struct __timezone_t/i \#if __BIONIC_AVAILABILITY_GUARD(35)' -e '/^typedef struct __timezone_t/a \#endif' "$ANDROID_NDK_SYSROOT/usr/include/time.h"
     fi
 
-    gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: |
     configure \
         --with-included-regex \

@@ -6,8 +6,6 @@ license: Vim
 dep-pkg: libncurses libintl python3 lua
 binbstd: 1
 
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 prepare: |
     printf '\n' > ../include.h
 

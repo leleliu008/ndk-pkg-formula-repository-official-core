@@ -1,7 +1,8 @@
-pkgtype: exe+lib
+pkgtype: lib
 summary: ISO AAC audio decoder
-web-url: https://sourceforge.net/projects/faac/
-src-url: https://github.com/FreewareAdvancedAudio/faad2/archive/refs/tags/2.11.4.tar.gz
-src-sha: ee479ccbae4a8387ab696e6f21a481bd83fe3881471cafa81b4ae59d7d3aed43
+web-url: https://freewareadvancedaudio.github.io
+src-url: https://github.com/FreewareAdvancedAudio/faad2/archive/refs/tags/2.12.0.tar.gz
+src-sha: 69e4f048c6aec5a099b2b8ca318dcb1c224d1056be0b320e8f7d11706016b1ec
 license: GPL-2.0-or-later
-bsystem: cmake
+dep-pkg: libfaac
+install: cmakew 2 -DFAAD_BUILD_TESTS=OFF -DFAAD_BUILD_FUZZ=OFF -DFAAC_USE_BUNDLED_SOURCE=OFF

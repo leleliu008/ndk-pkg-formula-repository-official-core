@@ -6,8 +6,6 @@ src-sha: 7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a
 license: LGPL-2.1-or-later GPL-3.0-only
 dep-pkg: libtasn1 libidn2 libnettle libz
 
-dopatch: gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
 install: |
     configure \
         --enable-gcc-warnings \

@@ -1,9 +1,9 @@
-summary: Tools and libraries to work with AppStream metadata
+summary: A command-line utility to work with AppStream metadata
 web-url: https://www.freedesktop.org/wiki/Distributions/AppStream/
-src-url: https://github.com/ximion/appstream/archive/refs/tags/v1.0.4.tar.gz
-src-sha: dff6efa67d9ea4797870d70e3370b9e3fa66ce3c749aba68e6b10222473463cf
+src-url: https://github.com/ximion/appstream/archive/refs/tags/v1.2.3.tar.gz
+src-sha: 12f01e127081c485a3e3056b6d30f54d003101689ff815adac6f1ef2b19af6ab
 license: LGPL-2.1-or-later
-dep-pkg: libxmlb libxml2 libyaml libcurl
+dep-pkg: libxmlb libxml2 libfyaml libcurl
 dep-upp: gettext-tools itstool xsltproc docbook-xsl gperf
 
 dopatch: gsed -i '/tests/d' meson.build
@@ -16,4 +16,5 @@ install: |
         -Dgir=false \
         -Ddocs=false \
         -Dapidocs=false \
-        -Dinstall-docs=false
+        -Dinstall-docs=false \
+        -Dbash-completion=false

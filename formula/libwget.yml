@@ -7,8 +7,6 @@ dep-pkg: libz libbz2 liblzma libzstd lzlib libbrotli libnghttp2 libopenssl libpc
 dep-upp: texinfo doxygen
 
 dopatch: |
-    gsed -i -e '/ftello/d' -e '/fseeko/d' ../include/ndk-pkg-common.h
-
     { "$CC" -x c - <<EOF
     int main() {
         struct ArrayList {
