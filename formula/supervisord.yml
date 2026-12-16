@@ -1,6 +1,6 @@
 summary: A go-lang supervisor implementation
-src-url: https://github.com/ochinchina/supervisord/archive/refs/tags/v0.7.6.tar.gz
-src-sha: 0fa60af5a650a3fb6d5e1acf00c6074edc5ac113f0e523a1de1a06c9e119bbed
+src-url: https://github.com/ochinchina/supervisord/archive/refs/tags/v0.7.7.tar.gz
+src-sha: e56e8867dffb81a9cdc12654b0a2e451a755dc0655669b20f3fbb037032cb56b
 license: MIT
 
 prepare: run go generate
