@@ -1,6 +1,6 @@
 summary: Watch a file or folder and automatically commit changes to a git repo easily
-src-url: https://github.com/gitwatch/gitwatch/archive/refs/tags/v0.6.tar.gz
-src-sha: 0c49fb357377479710578d82b51a71a9d306bab00adf9c6ab9dae18ee7541489
+src-url: https://github.com/gitwatch/gitwatch/archive/refs/tags/v0.7.tar.gz
+src-sha: 4f9a8e15e3fc108ff9249e3f367e4d655c22221edc609f076d6e3790e26ec997
 license: GPL-3.0-or-later
 
 prepare: mv -v gitwatch.sh gitwatch
