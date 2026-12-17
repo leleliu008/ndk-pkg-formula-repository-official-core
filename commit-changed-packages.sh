@@ -43,56 +43,60 @@ addnew() {
     run git push origin master
 }
 
+get_updated_version() {
+    unset VERSION_OLD
+    unset VERSION_NEW
+
+
+    for i in 1 2 3 4
+    do
+        case $i in
+            1)  VERSION_OLD="$(git diff -U0 "$1" | grep '^-version: ' | cut -c11-)"
+                ;;
+            2)  SRC_URL_OLD="$(git diff -U0 "$1" | grep '^-src-url: ' | cut -c11-)"
+                VERSION_OLD="$(../extract-version "$SRC_URL_OLD")"
+                ;;
+            3)  GIT_TAG_OLD="$(git diff -U0 "$1" | grep '^-git-tag: ' | cut -c11-)"
+                VERSION_OLD="$(../extract-version "$GIT_TAG_OLD")"
+                ;;
+            4)  GIT_REF_OLD="$(git diff -U0 "$1" | grep '^-git-ref: ' | cut -c11-)"
+                VERSION_OLD="$(../extract-version "$GIT_REF_OLD")"
+                ;;
+        esac
+
+        [ -n "$VERSION_OLD" ] && break
+    done
+
+
+    for i in 1 2 3 4
+    do
+        case $i in
+            1)  VERSION_NEW="$(git diff -U0 "$1" | grep '^+version: ' | cut -c11-)"
+                ;;
+            2)  SRC_URL_NEW="$(git diff -U0 "$1" | grep '^+src-url: ' | cut -c11-)"
+                VERSION_NEW="$(../extract-version "$SRC_URL_NEW")"
+                ;;
+            3)  GIT_TAG_NEW="$(git diff -U0 "$1" | grep '^+git-tag: ' | cut -c11-)"
+                VERSION_NEW="$(../extract-version "$GIT_TAG_NEW")"
+                ;;
+            4)  GIT_REF_NEW="$(git diff -U0 "$1" | grep '^+git-ref: ' | cut -c11-)"
+                VERSION_NEW="$(../extract-version "$GIT_REF_NEW")"
+                ;;
+        esac
+
+        [ -n "$VERSION_NEW" ] && break
+    done
+
+    return 0
+}
 
 update() {
+    get_updated_version "$@"
+
     unset VERSION
 
-    if  git diff -U0 "$1" | grep -q '^-version: ' &&
-        git diff -U0 "$1" | grep -q '^+version: ' ; then
-        VOLD="$(git diff -U0 "$1" | grep '^-version: ' | cut -c11-)"
-        VNEW="$(git diff -U0 "$1" | grep '^+version: ' | cut -c11-)"
-
-        if [ "$VOLD" != "$VNEW" ] ; then
-            VERSION=" $VOLD -> $VNEW"
-        fi
-
-    elif git diff -U0 "$1" | grep -q '^-src-url: ' &&
-         git diff -U0 "$1" | grep -q '^+src-url: ' &&
-         git diff -U0 "$1" | grep -q '^-src-sha: ' &&
-         git diff -U0 "$1" | grep -q '^+src-sha: ' ; then
-
-        SRC_URL_OLD="$(git diff -U0 "$1" | grep '^-src-url: ' | cut -c11-)"
-        SRC_URL_NEW="$(git diff -U0 "$1" | grep '^+src-url: ' | cut -c11-)"
-
-        VOLD="$(../extract-version "$SRC_URL_OLD")"
-        VNEW="$(../extract-version "$SRC_URL_NEW")"
-
-        if [ "$VOLD" != "$VNEW" ] ; then
-            VERSION=" $VOLD -> $VNEW"
-        fi
-    elif git diff -U0 "$1" | grep -q '^-git-tag: ' &&
-         git diff -U0 "$1" | grep -q '^+git-tag: ' ; then
-        GIT_TAG_OLD="$(git diff -U0 "$1" | grep '^-git-tag: ' | cut -c11-)"
-        GIT_TAG_NEW="$(git diff -U0 "$1" | grep '^+git-tag: ' | cut -c11-)"
-
-        VOLD="$(../extract-version "$GIT_TAG_OLD")"
-        VNEW="$(../extract-version "$GIT_TAG_NEW")"
-
-        if [ "$VOLD" != "$VNEW" ] ; then
-            VERSION=" $VOLD -> $VNEW"
-        fi
-
-    elif git diff -U0 "$1" | grep -q '^-git-ref: ' &&
-         git diff -U0 "$1" | grep -q '^+git-ref: ' ; then
-        GIT_REF_OLD="$(git diff -U0 "$1" | grep '^-git-ref: ' | cut -c11-)"
-        GIT_REF_NEW="$(git diff -U0 "$1" | grep '^+git-ref: ' | cut -c11-)"
-
-        VOLD="$(../extract-version "$GIT_REF_OLD")"
-        VNEW="$(../extract-version "$GIT_REF_NEW")"
-
-        if [ "$VOLD" != "$VNEW" ] ; then
-            VERSION=" $VOLD -> $VNEW"
-        fi
+    if [ "$VERSION_OLD" != "$VERSION_NEW" ] ; then
+        VERSION=" $VERSION_OLD -> $VERSION_NEW"
     fi
 
     printf '\n=====================================================>\n\n'
