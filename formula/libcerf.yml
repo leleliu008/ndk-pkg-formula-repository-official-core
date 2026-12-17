@@ -1,7 +1,7 @@
 summary: Numeric library for complex error functions
 git-url: https://jugit.fz-juelich.de/mlz/libcerf
-src-url: https://jugit.fz-juelich.de/mlz/lib/cerf/-/archive/v3.9/cerf-v3.9.tar.bz2
-src-sha: a227f03379c8d811ef80c7e9b4c8fdac6bed696602cb38dff026c29cb012dbf7
+src-url: https://jugit.fz-juelich.de/mlz/lib/cerf/-/archive/v3.10/cerf-v3.10.tar.bz2
+src-sha: f9e0576c3daaa88c546595ce01a402b2df4e372264a7032001321e71c3e9ae69
 license: MIT
 
 dopatch: |
