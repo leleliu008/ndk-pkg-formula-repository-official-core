@@ -1,6 +1,6 @@
 summary: Validate and define text-based and dynamic configuration
 web-url: https://cuelang.org/
-src-url: https://github.com/cue-lang/cue/archive/refs/tags/v0.18.0.tar.gz
-src-sha: b2d400d55c12963dd8ee472c6f72f63aa4be26fe3c23ad1441d03181864347b3
+src-url: https://github.com/cue-lang/cue/archive/refs/tags/v0.18.1.tar.gz
+src-sha: 606cfb3f5abbcf9b21818b0a71a12f2d1e78d5b22baf9316c48d3b1246c32d1c
 license: Apache-2.0
 install: gow -X cuelang.org/go/cmd/cue/cmd.version=$PACKAGE_VERSION ./cmd/cue
