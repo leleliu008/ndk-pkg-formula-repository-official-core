@@ -5,6 +5,8 @@ src-sha: cc720bc9511d8e0b09365e2c8b0e40817986be308cd96ca2705c807c955590ec
 license: LGPL-2.1-or-later
 dep-pkg: libisofs libburn liblanginfo
 
+dopatch: gsed -i 's|wait3(|wait4(-1,|' xorriso/parse_exec.c
+
 install: |
     configure \
         --enable-xattr \
