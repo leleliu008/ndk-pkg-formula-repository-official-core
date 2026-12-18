@@ -3,4 +3,4 @@ web-url: https://commonmark.org/
 src-url: https://github.com/commonmark/cmark/archive/refs/tags/0.31.2.tar.gz
 src-sha: f9bc5ca38bcb0b727f0056100fac4d743e768872e3bacec7746de28f5700d697
 license: BSD-2-Clause
-bsystem: cmake
+install: cmakew -DBUILD_SHARED_LIBS=OFF
