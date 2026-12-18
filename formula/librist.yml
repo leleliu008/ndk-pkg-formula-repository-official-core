@@ -1,7 +1,7 @@
 summary: Reliable Internet Stream Transport (RIST)
 git-url: https://code.videolan.org/rist/librist
-src-url: https://code.videolan.org/rist/librist/-/archive/v0.2.20/librist-v0.2.20.tar.gz
-src-sha: 9e40eeb87f014790531ad41326cc271b930a65962e4b15231b301fc59b29fe31
+src-url: https://code.videolan.org/rist/librist/-/archive/v0.2.21/librist-v0.2.21.tar.gz
+src-sha: 5c0f9f9327c0947eedd965016f9c4987cdf96e621153c74da38d8dc40c65deb2
 license: BSD-2-Clause
 dep-pkg: liblz4 libcjson libgnutls
 
