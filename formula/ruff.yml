@@ -1,7 +1,7 @@
 summary: An extremely fast Python linter, written in Rust
 web-url: https://docs.astral.sh/ruff/
-src-url: https://github.com/astral-sh/ruff/archive/refs/tags/0.17.7.tar.gz
-src-sha: ae77a6d547743f00b3ce034dac81b6ba0cbf5382abd77e99d2f9e326936f30d0
+src-url: https://github.com/astral-sh/ruff/archive/refs/tags/0.17.8.tar.gz
+src-sha: 53c5da87b7e8741be2d75889d4ad9481518e2877194fec9454d6f50446fe6965
 license: MIT
 dep-upp: gmake
 bscript: crates/ruff
