@@ -5,4 +5,5 @@ src-sha: d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b
 license: GPL-3.0-or-later
 dep-pkg: libpcre libxml2 libexecinfo libgetloadavg
 dep-upp: python3
+dep-lib: -ldl
 install: cmakew -DUSE_MATCHCOMPILER=On -DDISABLE_DMAKE=ON -DBUILD_SHARED_LIBS=OFF
