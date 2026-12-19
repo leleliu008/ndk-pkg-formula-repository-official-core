@@ -1,8 +1,8 @@
 summary: Z Shell
 web-url: https://www.zsh.org
 git-url: https://github.com/zsh-users/zsh
-src-url: https://downloads.sourceforge.net/project/zsh/zsh/5.9.2/zsh-5.9.2.tar.xz
-src-sha: 36fa734374b44783582cec09bcd67822e2f992c779ec1624ab5596df078d2f81
+src-url: https://downloads.sourceforge.net/project/zsh/zsh/5.9.3/zsh-5.9.3.tar.xz
+src-sha: 460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26
 license: MIT-Modern-Variant
 dep-pkg: libncurses libpcre2
 bsystem: autotools
