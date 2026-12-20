@@ -1,7 +1,7 @@
 summary: Vi IMproved - enhanced vi editor
 web-url: https://www.vim.org/
-src-url: https://github.com/vim/vim/archive/refs/tags/v9.2.1547.tar.gz
-src-sha: 020bc4c247fdda82c47ac18d533576b192acf126f9ed732c2fc0be59ccf7fc43
+src-url: https://github.com/vim/vim/archive/refs/tags/v9.2.1559.tar.gz
+src-sha: 4b56eb773002eb1c0b80505fecf21e1505880dceb03817572f0b33b578a20403
 license: Vim
 dep-pkg: libncurses libintl python3 lua
 binbstd: 1
