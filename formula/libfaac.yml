@@ -1,6 +1,6 @@
 summary: ISO AAC audio encoder
 web-url: https://sourceforge.net/projects/faac
-src-url: https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.1.tar.gz
-src-sha: f0f47c4626c9829373ba7fdba6dbc9d7016d51c23778bd0ce47cd2af62ee6dd6
+src-url: https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.1.1.tar.gz
+src-sha: 606daf51a3ac15b2a269bc5be2a04cd72e214c2de3864bc5d7dcdc3976083005
 license: LGPL-2.1-or-later
 install: mesonw -Dfrontend=false
