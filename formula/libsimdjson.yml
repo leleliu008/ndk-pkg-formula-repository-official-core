@@ -1,6 +1,6 @@
 summary: SIMD-accelerated C++ JSON parser
 web-url: https://simdjson.org
-src-url: https://github.com/simdjson/simdjson/archive/refs/tags/v5.4.1.tar.gz
-src-sha: 69441a278d01f834d3af21b6298ed7943afebfd04053b3830d584b2c4149f646
+src-url: https://github.com/simdjson/simdjson/archive/refs/tags/v5.5.0.tar.gz
+src-sha: 303efabe8349b54ff0cb01e2b90d95a5df818680aaa203961d71b0d99a4673ea
 license: Apache-2.0
 install: cmakew 2
