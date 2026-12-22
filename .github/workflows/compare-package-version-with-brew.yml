@@ -3,13 +3,10 @@ name: compare package version with brew
 on:
   workflow_dispatch:
 
-  schedule:
-    - cron: '0 20 * * *'
-
 jobs:
   compare:
 
-    runs-on: macos-15
+    runs-on: macos-latest
 
     env:
       GH_TOKEN: ${{ github.token }}
