@@ -6,6 +6,9 @@ license: BSD-2-Clause
 dep-pkg: liblz4 liblzo libzstd liblzma libbz2 libz libiconv libexpat libopenssl
 ldflags: -ldl
 
+fix-url: https://patch-diff.githubusercontent.com/raw/libarchive/libarchive/pull/3841.diff
+fix-sha: 0372cd005c4a9a59c30a5bd3233c827063fb3718518c3d1fb6aca41ff70287b1
+
 dopatch: |
     gsed -i '/CreatePkgConfigFile/d' CMakeLists.txt
     gsed -i 's|ENABLE_INSTALL|FALSE|' libarchive/CMakeLists.txt
