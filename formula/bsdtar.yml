@@ -1,13 +1,10 @@
 summary: BSD tar
 git-url: https://github.com/libarchive/libarchive
-src-url: https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz
-src-sha: a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2
+src-url: https://www.libarchive.org/downloads/libarchive-3.8.12.tar.xz
+src-sha: eee4c0cd98fd69ca77fa1d8aaca8fc5ecbb93551f3f577ab4fa81cee86faa950
 license: BSD-2-Clause
 dep-pkg: liblz4 liblzo libzstd liblzma libbz2 libz libiconv libexpat libopenssl
 ldflags: -ldl
-
-fix-url: https://patch-diff.githubusercontent.com/raw/libarchive/libarchive/pull/3841.diff
-fix-sha: 0372cd005c4a9a59c30a5bd3233c827063fb3718518c3d1fb6aca41ff70287b1
 
 dopatch: |
     gsed -i '/CreatePkgConfigFile/d' CMakeLists.txt
