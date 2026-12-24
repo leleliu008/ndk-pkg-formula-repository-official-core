@@ -2,7 +2,9 @@ summary: GNU version of the tar archiving utility
 src-url: https://ftp.gnu.org/gnu/tar/tar-1.35.tar.gz
 src-sha: 14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e
 license: GPL-3.0-or-later
-dep-pkg: libglob
+dep-pkg: libiconv libglob
+dep-lib:  -liconv
+
 ppflags: -D__USE_FORTIFY_LEVEL=0 -D__POSIX_VISIBLE=199209 -D__BSD_VISIBLE
 
 dopatch: |
@@ -18,4 +20,4 @@ install: |
         --without-posix-acls \
         --without-selinux \
         --disable-acl \
-        --disable-gcc-warnings
+        --disable-nls
