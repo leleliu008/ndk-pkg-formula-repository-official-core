@@ -1,0 +1,6 @@
+summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN
+web-url: https://noborus.github.io/trdsql/
+src-url: https://github.com/noborus/trdsql/archive/refs/tags/v1.2.3.tar.gz
+src-sha: 23a80d1c7cf44f458440ad9b6ffc5dc9305e98f191fbce102f47bf6be2c4fb17
+license: MIT
+install: gow -X github.com/noborus/trdsql.Version=$PACKAGE_VERSION ./cmd/trdsql
