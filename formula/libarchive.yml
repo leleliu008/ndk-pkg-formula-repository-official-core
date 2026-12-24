@@ -1,7 +1,7 @@
 summary: Multi-format archive and compression library
 git-url: https://github.com/libarchive/libarchive
-src-url: https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz
-src-sha: a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2
+src-url: https://www.libarchive.org/downloads/libarchive-3.8.12.tar.xz
+src-sha: eee4c0cd98fd69ca77fa1d8aaca8fc5ecbb93551f3f577ab4fa81cee86faa950
 license: BSD-2-Clause
 dep-pkg: liblz4 liblzo libzstd liblzma libbz2 libz libiconv libexpat libopenssl
 
