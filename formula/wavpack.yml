@@ -1,6 +1,6 @@
 summary: Hybrid lossless audio compression
-git-url: https://github.com/dbry/WavPack
-src-url: https://www.wavpack.com/wavpack-5.9.0.tar.xz
+web-url: https://www.wavpack.com/
+src-url: https://github.com/dbry/WavPack/releases/download/5.9.0/wavpack-5.9.0.tar.xz
 src-sha: b5291bc4e6d69ebbd3da3800c5bf4a70f19bb92679b23e09b3b612c1e648d1ff
 license: BSD-3-Clause
 dep-pkg: libiconv libglob
