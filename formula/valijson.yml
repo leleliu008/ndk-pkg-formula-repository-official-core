@@ -1,7 +1,7 @@
 pkgtype: lib
 summary: Header-only C++ library for JSON Schema validation
-src-url: https://github.com/tristanpenman/valijson/archive/refs/tags/v1.1.5.tar.gz
-src-sha: 49019c677d7290d8ba9c3f3978a76a96f5325dbd4a637de8a5a825a8c92c7ecb
+src-url: https://github.com/tristanpenman/valijson/archive/refs/tags/v1.1.6.tar.gz
+src-sha: 9e1c810dff99fb856a1355ba01e827e14598a2faf058335de6b528060ba93e2c
 license: BSD-2-Clause
 dep-pkg: libjsoncpp
 bsystem: cmake
