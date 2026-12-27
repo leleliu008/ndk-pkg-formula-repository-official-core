@@ -1,6 +1,6 @@
 summary: Ncurses BitTorrent client based on libtorrent-rakshasa
-src-url: https://github.com/rakshasa/rtorrent/releases/download/v0.16.31/rtorrent-0.16.31.tar.gz
-src-sha: 77b0f5dbc7a3b34ad1cd8054607f41930604c814696b7ae2dc50486772c565fa
+src-url: https://github.com/rakshasa/rtorrent/releases/download/v0.16.32/rtorrent-0.16.32.tar.gz
+src-sha: 9e974d3580efa29294d8351bb8bd7c6aada84820e056affdd907114c2924bc55
 license: GPL-2.0-or-later
 dep-pkg: libncurses libtorrent-rakshasa
 install: configure --enable-ipv6
