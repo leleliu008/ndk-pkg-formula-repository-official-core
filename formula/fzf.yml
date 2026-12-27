@@ -1,5 +1,5 @@
 summary: A command-line fuzzy finder written in Go
-src-url: https://github.com/junegunn/fzf/archive/refs/tags/v0.76.0.tar.gz
-src-sha: 9e2d0314b6c580c56a64c23cafa652a61df43ca6682b8dcdc8f03187f452a811
+src-url: https://github.com/junegunn/fzf/archive/refs/tags/v0.77.0.tar.gz
+src-sha: 80f2bf5b5f26ce39958de421f7c757a4ec1b42c365de037349b0acc101449f12
 license: MIT
 install: gow -X main.version=$PACKAGE_VERSION -X main.revision=ndk-pkg
