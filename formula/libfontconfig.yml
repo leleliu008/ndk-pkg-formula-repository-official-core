@@ -1,8 +1,8 @@
 summary: XML-based font configuration library
 web-url: https://wiki.freedesktop.org/www/Software/fontconfig
 git-url: https://gitlab.freedesktop.org/fontconfig/fontconfig
-src-url: https://gitlab.freedesktop.org/fontconfig/fontconfig/-/archive/2.18.4/fontconfig-2.18.4.tar.gz
-src-sha: cecf4125622ed674d5630b6deaeff43e3695afe197bdcc560363a1820d858112
+src-url: https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.19.0/fontconfig-2.19.0.tar.xz
+src-sha: 726aa8ef573c08ae3a721ed537dea45070bd23f531b369a5b65034f4e3553227
 license: MIT
 dep-pkg: libfreetype libexpat libiconv
 dep-upp: gperf python3
