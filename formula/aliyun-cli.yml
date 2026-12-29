@@ -1,5 +1,5 @@
 summary: Universal Command-Line Interface for Alibaba Cloud
-src-url: https://github.com/aliyun/aliyun-cli/archive/refs/tags/v3.7.4.tar.gz
-src-sha: 06eb8ff9a5b94c576eca29c268cab1f79eec0622b6cd8ccf8653192a644144dc
+src-url: https://github.com/aliyun/aliyun-cli/archive/refs/tags/v3.7.5.tar.gz
+src-sha: 4c0b06c466f7b174bc36cc980698e34ce9645baaed2cddde8c823fe01cf04b4b
 license: Apache-2.0
 install: gow -X github.com/aliyun/aliyun-cli/v3/cli.Version="$PACKAGE_VERSION" -o aliyun main/main.go
