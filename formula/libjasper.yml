@@ -1,7 +1,7 @@
 summary: Library for manipulating JPEG-2000 images
 web-url: https://ece.engr.uvic.ca/~frodo/jasper/
-src-url: https://github.com/jasper-software/jasper/releases/download/version-4.2.9/jasper-4.2.9.tar.gz
-src-sha: f71cf643937a5fcaedcfeb30a22ba406912948ad4413148214df280afc425454
+src-url: https://github.com/jasper-software/jasper/releases/download/version-4.3.0/jasper-4.3.0.tar.gz
+src-sha: c7f3f2678696fd9479c10ccacc3d8239993a11d9d5e909f9e1b93a20298802f1
 license: JasPer-2.0
 dep-pkg: libjpeg-turbo
 
