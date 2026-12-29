@@ -1,8 +1,8 @@
 summary: C access to FITS data files with optional Fortran wrappers
 git-url: https://github.com/HEASARC/cfitsio
 web-url: https://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html
-src-url: https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.7.0.tar.gz
-src-sha: ce573bbea8e75b429f8c3d3e86498741ba3dc9628a1530d2f65268397ad059e8
+src-url: https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/c/cfitsio-4.8.0.tar.gz
+src-sha: eaf067d2df06a8d46da0041d2e57328b259c6de67d97dc4764081b013760cd73
 license: CFITSIO
 dep-pkg: libcurl libz
 install: cmakew 2 -DUTILS=OFF -DTESTS=OFF -DUSE_PTHREADS=ON -DUSE_CURL=ON -DCMAKE_INSTALL_INCLUDEDIR=include
