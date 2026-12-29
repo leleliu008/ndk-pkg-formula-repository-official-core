@@ -1,6 +1,6 @@
 summary: A backup tool that provides fast, encrypted, deduplicated backups
-src-url: https://github.com/rustic-rs/rustic/archive/refs/tags/v0.12.0.tar.gz
-src-sha: 41c496bee7dcfad0922d4d9e760be19f713ffaaa55fe92716943ca3ecc62d26e
+src-url: https://github.com/rustic-rs/rustic/archive/refs/tags/v0.12.1.tar.gz
+src-sha: acf94079c95436066ebbb2a2626c1535aa6470cbc32c2f7ec82c44de70fa616b
 license: MIT Apache-2.0
 bsystem: cargo
 prepare: export AWS_LC_SYS_NO_JITTER_ENTROPY=1
