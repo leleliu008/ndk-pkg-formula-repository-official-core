@@ -1,5 +1,5 @@
 summary: JQ clone focussed on correctness, speed, and simplicity
-src-url: https://github.com/01mf02/jaq/archive/refs/tags/v3.2.0.tar.gz
-src-sha: 5478dd880f98abe4fdf13e7c38289aaa98b25e063ba40e8b9e69b22e2dc64ce7
+src-url: https://github.com/01mf02/jaq/archive/refs/tags/v3.3.0.tar.gz
+src-sha: f2a6168b05da2bf512d3da51f64cf6f087acbfbed00ca968bc80b908e4a88259
 license: MIT
 install: cargow install --path jaq
