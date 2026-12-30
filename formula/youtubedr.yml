@@ -1,5 +1,5 @@
 summary: A command-line tool to download videos from youtube.com
-src-url: https://github.com/kkdai/youtube/archive/refs/tags/v2.11.1.tar.gz
-src-sha: 07cc036234d684a7906e579394fc6d2c7ea690bc5c567421bf68cd91cfac6d61
+src-url: https://github.com/kkdai/youtube/archive/refs/tags/v2.12.0.tar.gz
+src-sha: 55f607a708052e3df8e2df5f190574ee75e0dc51656c8e3dd3791ab84f91517d
 license: MIT
 install: gow -X main.version=$PACKAGE_VERSION -X main.date=$(date -u +'%Y-%m-%dT%H:%M:%SZ') ./cmd/youtubedr
