@@ -1,6 +1,6 @@
 summary: A syntax-highlighting pager for git and diff output
-src-url: https://github.com/dandavison/delta/archive/refs/tags/0.25.0.tar.gz
-src-sha: 01039e7f14e2a42c79498b188291f8a739153848fd2b8a0e1613102cb4a940fe
+src-url: https://github.com/dandavison/delta/archive/refs/tags/0.26.3.tar.gz
+src-sha: a0b441d967d0bd1e67bad6ee392ada33d33a9d51ec28fda843e5db83a06e665a
 license: MIT
 dep-pkg: libz
 install: cargow install --no-default-features
