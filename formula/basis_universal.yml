@@ -4,7 +4,4 @@ src-sha: 4c5fa42898d1c9bea74de6379fc900ce361b1122b96b0fc983b4a0bc22d18c22
 version: 3.0
 license: Apache-2.0
 bsystem: cmake
-
-dopatch: gsed -i '/strip/c message("--")' CMakeLists.txt
-
 cpfiles: ../bin/basisu
