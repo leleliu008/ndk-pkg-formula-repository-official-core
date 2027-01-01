@@ -1,5 +1,5 @@
 summary: Rust task runner and build tool
-src-url: https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.38.2.tar.gz
-src-sha: 573f58495a9a34b55bf5f7ab49f545bccdcc4aecde817abbc4583b1a58fb52a8
+src-url: https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.39.0.tar.gz
+src-sha: 95a8a6013b31aa228d4e4b1969c4ed86f6cb4ddf86f963749e73cb88f4f2d95c
 license: Apache-2.0
 bsystem: cargo
