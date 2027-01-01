@@ -1,6 +1,6 @@
 summary: Open source xHE-AAC encoder
-src-url: https://gitlab.com/ecodis/exhale/-/archive/v1.2.2/exhale-v1.2.2.tar.gz
-src-sha: a46a085e3f8049ece2cba5ab3dd80e85fd198e81277b5292ca198a25a80088f1
+src-url: https://gitlab.com/ecodis/exhale/-/archive/v1.2.2.2/exhale-v1.2.2.2.tar.gz
+src-sha: c3e9bc3d3718cd63fd8a34007e41b3798105a74e950c204b189ee3ccf1537c5b
 
 dopatch: gsed -i '/add_subdirectory(src\/app)/d' CMakeLists.txt
 
