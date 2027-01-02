@@ -1,7 +1,7 @@
 summary: A command-line tool for generating documentation from annotated programming language source files
 web-url: https://www.doxygen.nl/
-src-url: https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0.src.tar.gz
-src-sha: a1deed70a6785bbec95a2b2a9e419dc7f7b223a9d74a8644ae611c8e2dcdd354
+src-url: https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.src.tar.gz
+src-sha: cc251f5cb22e567494d4438d4974fed676b89233bcbd1bcedc75fd5aff2a7f21
 license: GPL-2.0-only
 dep-upp: gm4 flex bison python3
 dep-pkg: libiconv libfmt libspdlog libsqlite3
