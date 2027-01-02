@@ -170,11 +170,15 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    char buf[50];
+    if (argv[1][0] == '\0') {
+        return 0;
+    }
+
+    char buf[50]; buf[0] = '\0';
 
     int ret = extract_version(argv[1], buf, 50);
 
-    if (ret == 0) {
+    if (ret == 0 && buf[0] != '\0') {
         puts(buf);
     }
 
