@@ -1,0 +1,5 @@
+summary: A command line tool for browsing Hacker News in your terminal
+src-url: https://github.com/bensadeh/circumflex/archive/refs/tags/5.1.tar.gz
+src-sha: 2e978f57b426ff7c5fc0fedf7e510f9669da9a3886cb54a29f2bd846d4a04a06
+license: MIT
+install: gow -o clx ./cmd/clx
